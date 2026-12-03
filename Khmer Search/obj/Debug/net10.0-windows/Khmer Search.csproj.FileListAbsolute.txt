@@ -1,0 +1,28 @@
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\bin\Debug\net10.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\bin\Debug\net10.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\bin\Debug\net10.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\bin\Debug\net10.0-windows\Khmer Search.exe
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\bin\Debug\net10.0-windows\Khmer Search.deps.json
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\bin\Debug\net10.0-windows\Khmer Search.runtimeconfig.json
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\bin\Debug\net10.0-windows\Khmer Search.runtimeconfig.dev.json
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\bin\Debug\net10.0-windows\Khmer Search.dll
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\bin\Debug\net10.0-windows\Khmer Search.pdb
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\bin\Debug\net10.0-windows\Microsoft.Web.WebView2.Core.dll
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\bin\Debug\net10.0-windows\Microsoft.Web.WebView2.WinForms.dll
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\bin\Debug\net10.0-windows\Microsoft.Web.WebView2.Wpf.dll
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\bin\Debug\net10.0-windows\Microsoft.Web.WebView2.Core.xml
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\bin\Debug\net10.0-windows\Microsoft.Web.WebView2.WinForms.xml
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\bin\Debug\net10.0-windows\Microsoft.Web.WebView2.Wpf.xml
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\obj\Debug\net10.0-windows\Khmer Search.csproj.AssemblyReference.cache
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\obj\Debug\net10.0-windows\Khmer_Search.Khmer_Search.resources
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\obj\Debug\net10.0-windows\Khmer Search.csproj.GenerateResource.cache
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\obj\Debug\net10.0-windows\Khmer Search.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\obj\Debug\net10.0-windows\Khmer Search.AssemblyInfoInputs.cache
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\obj\Debug\net10.0-windows\Khmer Search.AssemblyInfo.cs
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\obj\Debug\net10.0-windows\Khmer Search.csproj.CoreCompileInputs.cache
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\obj\Debug\net10.0-windows\Khmer Se.878D8A25.Up2Date
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\obj\Debug\net10.0-windows\Khmer Search.dll
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\obj\Debug\net10.0-windows\refint\Khmer Search.dll
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\obj\Debug\net10.0-windows\Khmer Search.pdb
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\obj\Debug\net10.0-windows\Khmer Search.genruntimeconfig.cache
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\obj\Debug\net10.0-windows\ref\Khmer Search.dll

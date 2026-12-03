@@ -1,0 +1,7 @@
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\obj\Release\net10.0-windows\win-x64\Khmer Search.csproj.AssemblyReference.cache
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\obj\Release\net10.0-windows\win-x64\Khmer_Search.Khmer_Search.resources
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\obj\Release\net10.0-windows\win-x64\Khmer Search.csproj.GenerateResource.cache
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\obj\Release\net10.0-windows\win-x64\Khmer Search.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\obj\Release\net10.0-windows\win-x64\Khmer Search.AssemblyInfoInputs.cache
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\obj\Release\net10.0-windows\win-x64\Khmer Search.AssemblyInfo.cs
+C:\Users\IT3\Documents\Khmer Search\Khmer Search\obj\Release\net10.0-windows\win-x64\Khmer Search.csproj.CoreCompileInputs.cache
